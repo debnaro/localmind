@@ -6,6 +6,8 @@ It captures notes from APIs, MCP clients, Obsidian, Telegram, and optional devic
 
 The goal is simple: give Codex, Claude, ChatGPT, Cursor, or your own agents a durable context layer that you own.
 
+LocalMind is built for developers who want practical agent memory without handing their private context to another SaaS.
+
 ## What It Does
 
 - Captures notes, decisions, project logs, tasks, and memories.
