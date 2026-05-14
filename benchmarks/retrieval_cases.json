@@ -1,0 +1,130 @@
+[
+  {
+    "name": "project decision exact note",
+    "query": "Project Decision",
+    "source": "obsidian",
+    "limit": 5,
+    "max_rank": 3,
+    "expect_any": ["project decision"],
+    "must_not_include": []
+  },
+  {
+    "name": "operating guide exact title",
+    "query": "LocalMind Operating Guide",
+    "source": "obsidian",
+    "limit": 5,
+    "max_rank": 5,
+    "expect_any": ["open brain operating guide"],
+    "must_not_include": []
+  },
+  {
+    "name": "troubleshooting guide exact title",
+    "query": "LocalMind Troubleshooting Guide",
+    "source": "obsidian",
+    "limit": 5,
+    "max_rank": 5,
+    "expect_any": ["open brain troubleshooting guide"],
+    "must_not_include": []
+  },
+  {
+    "name": "sync test note",
+    "query": "LocalMind sync test",
+    "source": "obsidian",
+    "limit": 5,
+    "max_rank": 3,
+    "expect_any": ["open brain sync test"],
+    "must_not_include": []
+  },
+  {
+    "name": "mobile sync",
+    "query": "mobile sync",
+    "source": "obsidian",
+    "limit": 5,
+    "max_rank": 5,
+    "expect_any": ["mobile sync"],
+    "must_not_include": []
+  },
+  {
+    "name": "telegram capture",
+    "query": "telegram capture",
+    "source": "telegram",
+    "limit": 5,
+    "max_rank": 5,
+    "expect_any": ["telegram capture"],
+    "must_not_include": []
+  },
+  {
+    "name": "mcp capture",
+    "query": "mcp capture",
+    "source": "mcp",
+    "limit": 5,
+    "max_rank": 5,
+    "expect_any": ["mcp capture"],
+    "must_not_include": []
+  },
+  {
+    "name": "decision note",
+    "query": "decision note",
+    "source": "mcp",
+    "limit": 5,
+    "max_rank": 5,
+    "expect_any": ["decision"],
+    "must_not_include": []
+  },
+  {
+    "name": "embedding retry",
+    "query": "embedding retry",
+    "limit": 5,
+    "max_rank": 5,
+    "expect_any": ["embedding retry"],
+    "must_not_include": []
+  },
+  {
+    "name": "memory compaction",
+    "query": "memory compaction",
+    "limit": 5,
+    "max_rank": 5,
+    "expect_any": ["memory compaction"],
+    "must_not_include": []
+  },
+  {
+    "name": "retrieval benchmark",
+    "query": "retrieval benchmark",
+    "limit": 5,
+    "max_rank": 5,
+    "expect_any": ["retrieval benchmark"],
+    "must_not_include": []
+  },
+  {
+    "name": "weekly review",
+    "query": "weekly review",
+    "limit": 5,
+    "max_rank": 5,
+    "expect_any": ["weekly review"],
+    "must_not_include": []
+  },
+  {
+    "name": "local first memory",
+    "query": "local first memory",
+    "limit": 5,
+    "max_rank": 5,
+    "expect_any": ["local first"],
+    "must_not_include": []
+  },
+  {
+    "name": "task coordination",
+    "query": "task coordination",
+    "limit": 5,
+    "max_rank": 5,
+    "expect_any": ["task coordination"],
+    "must_not_include": []
+  },
+  {
+    "name": "source quality",
+    "query": "source quality",
+    "limit": 5,
+    "max_rank": 5,
+    "expect_any": ["source quality"],
+    "must_not_include": []
+  }
+]

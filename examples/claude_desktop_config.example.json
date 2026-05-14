@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "localmind": {
+      "command": "/absolute/path/to/localmind/.venv/bin/python",
+      "args": ["/absolute/path/to/localmind/scripts/localmind-mcp-proxy.py"],
+      "env": {
+        "LOCALMIND_MCP_URL": "http://127.0.0.1:8766/mcp",
+        "LOCALMIND_MCP_TOKEN": "replace-with-token-from-MCP_CLIENT_TOKENS_JSON"
+      }
+    }
+  }
+}

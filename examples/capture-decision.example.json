@@ -1,0 +1,6 @@
+{
+  "content": "# Use LocalMind as local agent memory\n\n## Context\nMultiple AI clients need shared context without uploading private notes to a hosted service.\n\n## Decision\nRun LocalMind locally and connect clients through MCP.\n\n## Why\nThis keeps data owned by the user while giving agents a shared retrieval layer.\n\n## Next\nSet up PostgreSQL, Ollama, REST API, and MCP server.",
+  "note_type": "decision",
+  "source": "manual",
+  "tags": ["decision", "localmind"]
+}

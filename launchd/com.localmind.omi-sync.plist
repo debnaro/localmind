@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.localmind.omi-sync</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>__LOCALMIND_DIR__/scripts/sync_omi_to_localmind.sh</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>__HOME_DIR__</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin</string>
+        <key>LOCALMIND_DIR</key>
+        <string>__LOCALMIND_DIR__</string>
+        <key>LOCALMIND_API_TOKEN</key>
+        <string>__LOCALMIND_API_TOKEN__</string>
+    </dict>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>StartInterval</key>
+    <integer>900</integer>
+
+    <key>WatchPaths</key>
+    <array>
+        <string>__OMI_DB_PATH__</string>
+    </array>
+
+    <key>StandardOutPath</key>
+    <string>__HOME_DIR__/Library/Logs/localmind/omi-sync.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>__HOME_DIR__/Library/Logs/localmind/omi-sync.log</string>
+</dict>
+</plist>
